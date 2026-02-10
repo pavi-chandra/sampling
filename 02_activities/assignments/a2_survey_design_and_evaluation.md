@@ -40,31 +40,33 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: Scenario 1
 
 Describe the purpose of your survey:
-```
+
 write your answer here...
-```
+The purpose of the surve is to understand why there is an incrase in turnover among entry- and lower- level employees at this compnay.  The company wishes to understand why this turnover is happening, and what changes need to occur to improve employee satisfaction. The reuslts may help HR deparment to recommend improvements to increase engagement and reduce turnover. 
 
 Describe your target population, sampling frame, sampling units, and observational units:
-```
+
 write your answer here...
-```
+Target population:  All current entry- and lower-level employee working in the company.
+Sampling frame:  Employees in entry- and lower- level employees in the HR Database. 
+Sampling units: Employees selected to participate in the survey
+Obervational units:  Employees who complete the survey.  
+Overall sampling strategy:  Simple random sampling as it will give every employee an equal chance of being selected. 
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
+1. How satisfied are you with your overall expeience working at this company (Likert scale from very satisfied to very dissatisfied)
+2. How effective was your onboarding when you started in your role (Likert scale) - very effective to very ineffective)
+3. How would you rate the support you receive from your direct manager? (Likert scale - Excellent to very poor)
+4. Do you feel your workload is manageable (Likert scale Very manageable to very unmanageable)
+5. Do you feel you are being compensated fairly relative to your responsibilities? (Likert - strongly agree to strongly disagree)
+6. Do you feel like you have career growth opportunities within teh company (MC: Yes, somewhat, no)
+7. How likely are you to still be working in this company one yar form now? (Likert - Very likely to very unlikely)
+8. Do you have any suggestions that company can do to increase your job satisfaction  (open ended response)
+
 
 ## Part B - Survey Evaluation:
 
@@ -72,7 +74,20 @@ Identify and describe survey features:
 
 ```
 write your answer here
-```
+1. Sample type: This is a sample survey with a cross-sectional design.  The sample is based on a stratified design. 
+
+2. Sample size: A field sample of approximatively 50,000 units was used. Among them, about 40,000 invitation letters to the electronic questionnaire were sent to selected households across Canada. 
+3. Target population: The target population includes all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions.
+4. Sampling frame:  This survey uses a frame that combines landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame.
+5. Survey mode(s): Responding to this survey is voluntary. Data are collected directly from survey respondents either through an electronic questionnaire or through CATI.
+6. Timeline: 2018-09-04 to 2018-12-28
+7. Response rate:  The overall response rate is 41.9%.
+8. Weights:  Each person selected in the sample represents several other persons not in the sample.  The survey provides a person-level weight (WGHT_PER) to estimate of the number of persons (non-institutionalized and aged 15 or over) having one or several given characteristics. In addition, bootstrap weights have been created for the purpose of design-based variance estimation. The weights are adjusted so that weighted survey results match population totals for certain characteristics (e.g., age‑sex groups by province), which improves precision of the estimates.
+9. Data processing:  Processing used the SSPE set of generalized processing steps and utilities to allow subject matter and survey support staff to specify and run the processing of the survey in a timely fashion with high quality outputs. Edits were performed automatically and manually at various stages of processing at macro and micro levels. They included family, consistency and flow edits. Family relationships were checked to ensure the integrity of matrix data. A series of checks were done to ensure the consistency of survey data.   Error detection was done through edits programmed into the CATI system.
+10. Cleaning, imputation, etc:  Most imputation were made using donor records.  It was selected by comparing the characteristics of donor record to the recipient record.  the donor with the highest score was chosen to fill the missing information of the non-respondent. If it was tied, then it was chosen at random.  Imputation was carried out in nine steps. The first step was imputing personal and family income, followed by formal volunteering variables, then informal volunteering variables and then donation file and solicitation methods.  As income was not asked in the survey, the information was obtained by linking to the tax data of the respondents.    
+11. Sources of error: There may be both sampling and non-sampling error. As the data are based on a sample of persons, they are subject to sampling error as estimates based on a sample will vary from sample to sample.  The non-sampling error includes imperfect coverage (i.e. household without telephone were not surveyed) and non-response at the household level and the individual level. Other types of non-sampling errors can include response errors and processing errors.   
+12. Limitations, known biases, etc: Household without telephones were excluded that could have caused some undercoverage. Thought weighting agjusgmentere were made, there could be some biases is the adjustments. 
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234#a1
 
 ## Rubric
 
